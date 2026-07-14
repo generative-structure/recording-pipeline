@@ -14,7 +14,7 @@ authors:
   - given-names: "TODO-GIVEN"
     family-names: "TODO-FAMILY"
     affiliation: "TODO-AFFILIATION"
-doi: "TODO-RESERVED-DOI"
+doi: "10.5281/zenodo.21364107"
 version: "v10.4-artifact"
 date-released: "2026-07-14"
 license: CC-BY-4.0
@@ -27,4 +27,4 @@ keywords:
   - quantization
   - prime factorization
   - election forensics
-repository-artifact: "TODO-ZENODO-URL"
+repository-artifact: "https://doi.org/10.5281/zenodo.21364107"
